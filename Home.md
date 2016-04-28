@@ -1,5 +1,5 @@
 Welcome to the node-red-contrib-opcua wiki!
 
-Roadmap: when node-opcua supports alarms & events->implemented event node and modified client to subscribe alarms & events.
+Roadmap: Implemented event node and modified client to subscribe alarms & events.
+         Msg contains all event fields and example contains how to select node and event type.
 
-TODO: Fine tune payload, initial commit makes just string.
